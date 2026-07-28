@@ -80,18 +80,13 @@ Catatanku adalah aplikasi CRUD (Create, Read, Update, Delete) sederhana untuk me
 | POST | `/api/update.php` | Update catatan |
 | POST | `/api/delete.php` | Hapus catatan |
 
-## 📱 Screenshot
-
-| Daftar Catatan | Tambah/Edit Catatan |
-|---|---|
-| _tambahkan screenshot di sini_ | _tambahkan screenshot di sini_ |
 
 ## 🎥 Video Demo
 
-[Link YouTube demo aplikasi](#)
+[Link YouTube demo aplikasi](https://youtu.be/GZP7mMp6yAI?si=buNYMuUU4Ci8iDHx)
 
 ## 👤 Author
 
-**Nama:** —
-**NIM:** —
-**Mata Kuliah:** Mobile Programming — Praktikum CRUD Android Networking & MySQL
+**Nama:*Nur Holisah * —
+**NIM:*2321400057* —
+**Mata Kuliah:** Mobile computing — Praktikum CRUD Android Networking & MySQL
