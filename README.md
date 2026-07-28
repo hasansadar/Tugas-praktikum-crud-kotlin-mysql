@@ -1,6 +1,6 @@
 # 📝 Catatanku — CRUD Notes App
 
-Aplikasi mobile pencatatan tugas/kegiatan berbasis **Kotlin Native Android**, terhubung ke **database MySQL** melalui **REST API (PHP)**. Dibuat sebagai tugas praktikum mata kuliah Mobile Programming.
+Aplikasi mobile pencatatan tugas/kegiatan berbasis **Kotlin Native Android**, terhubung ke **database MySQL** melalui **REST API (PHP)**. Dibuat sebagai tugas praktikum mata kuliah Mobile computing.
 
 ## 📌 Deskripsi
 
