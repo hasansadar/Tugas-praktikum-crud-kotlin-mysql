@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- cleartextTrafficPermitted="true" di sini berarti SEMUA koneksi HTTP (bukan HTTPS)
+         diizinkan. Ini hanya untuk keperluan development/tugas praktikum di jaringan lokal,
+         JANGAN dipakai untuk aplikasi production/rilis ke publik. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
